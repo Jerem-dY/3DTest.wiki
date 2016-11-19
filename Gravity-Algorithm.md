@@ -1,4 +1,4 @@
-In this page I'm gonna explain my gravity algorithm. There is 2 ways to do it.
+In this page I'm gonna explain my gravity algorithm. There are 2 ways.
 
 
 ## The first way (with *app.GetUpdateTime()*)
