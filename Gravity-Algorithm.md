@@ -37,7 +37,7 @@ inline bool gravity(float &dist, Ndk::Application &app, InitParams &initParams, 
 ***
 Note that the gravity, to be efficient, would be about 0.3.
 
-## The second way (with *Nz::GetElapsedMilliseconds()*)
+## The second method (with *Nz::GetElapsedMilliseconds()*)
 
 ``` cpp
 inline bool gravity(float &dist, Ndk::Application &app, InitParams &initParams, Nz::Vector3f &vecGround, Nz::Vector3f &targetPos)
